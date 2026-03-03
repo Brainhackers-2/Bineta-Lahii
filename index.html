@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Planning · Birane · L2 Ziguinchor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== HEADER ===== -->
+  <div class="header">
+    <div class="header-tag">Université de Ziguinchor · L2 Informatique</div>
+    <div class="header-ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-line right"></div>
+    </div>
+    <h1>Planning Intelligent</h1>
+    <p class="header-sub">Prières · Repos obligatoire · Révisions optimisées · 2025–2026</p>
+  </div>
+
+  <!-- ===== SÉLECTEUR DE JOUR ===== -->
+  <div class="day-strip" id="dayStrip"></div>
+
+  <!-- ===== PROGRESSION DU JOUR ===== -->
+  <div class="time-progress-wrap">
+    <span class="time-progress-label">Progression du jour</span>
+    <div class="time-progress-bar-bg">
+      <div class="time-progress-bar-fill" id="progressFill" style="width:0%"></div>
+    </div>
+    <span class="time-progress-now" id="progressNow">—</span>
+  </div>
+
+  <!-- ===== STATISTIQUES ===== -->
+  <div class="stats-bar" id="statsBar"></div>
+
+  <!-- ===== LÉGENDE ===== -->
+  <div class="legend">
+    <span class="leg-chip" style="background:rgba(99,102,241,0.1);border-color:rgba(99,102,241,0.25);color:#a5b4fc;">🤲 Prière</span>
+    <span class="leg-chip" style="background:rgba(75,159,225,0.08);border-color:rgba(75,159,225,0.2);color:#7ec8f7;">😮‍💨 Repos</span>
+    <span class="leg-chip" style="background:rgba(45,212,160,0.08);border-color:rgba(45,212,160,0.2);color:#5eead4;">✏️ Révision</span>
+    <span class="leg-chip" style="background:rgba(255,255,255,0.03);border-color:rgba(255,255,255,0.1);color:#7a8399;">📚 Cours</span>
+  </div>
+
+  <!-- ===== TITRE DU JOUR + BADGE ===== -->
+  <div class="tl-header">
+    <div class="tl-title" id="tlTitle">Lundi</div>
+    <div id="tlBadge"></div>
+  </div>
+
+  <!-- ===== TIMELINE ===== -->
+  <div class="timeline" id="timeline"></div>
+
+  <!-- ===== RÈGLES D'OR ===== -->
+  <div class="rules-section">
+    <div class="section-title">Règles d'or</div>
+    <div id="rules"></div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div class="footer">
+    <div class="footer-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="footer-sub">Planifié pour Bineta · L2 Ziguinchor · 2026</div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
